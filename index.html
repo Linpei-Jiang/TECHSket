@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHSket</title>
+    <link rel="stylesheet" href="cssFiles/index.css">
+    <link rel="stylesheet" href="HEADER_FOOTER/HEADER.css">
+    <link rel="stylesheet" href="HEADER_FOOTER/FOOTER.css">
+    <link rel="icon" type="svg" href="image_icon_video/icon/TECHSket_Logo_ColorBack.svg">
+    <script src="jsFiles/index.js"></script>
+</head>
+<body>
+    <header id="header" data-page="home"></header>
+    <main style="width: 100%; height: 300vh;">
+
+        <section class="hero">
+            <div class="heroLeft">
+                <h1>Where you can get free <span style="color: #4AB2A7;">Programs</span> to level up your career</h1>
+                <p>TECHSket empowers females by providing free and trusted educational resources to break down barriers in STEM fields.</p>
+            </div>
+            <div class="heroRight"></div>
+        </section>
+
+        <section class="ourResources">
+            <div class="sectionTitle">
+                <h2>Our Resources</h2>
+                <p>We provide free resources & tools to help you create the future career pathways</p>
+            </div>
+
+            <div class="sectionContent">
+                <a href="#" class="resourceBox"><h3>Web Development</h3><p>Explore the world of web development with expert resources</p></a>
+                <a href="#" class="resourceBox"><h3>App Development</h3><p>Build innovative and intuitive apps with expert development resources</p></a>
+                <a href="#" class="resourceBox"><h3>Game Development</h3><p>Create innovative games with expert resources</p></a>
+                <a href="#" class="resourceBox"><h3>Product/Project Management</h3><p>Transform your project management skills with our expert resources and guidance</p></a>
+                <a href="#" class="resourceBox"><h3>Software Engineering</h3><p>Master the art of software engineering with our comprehensive resources</p></a>
+                <a href="#" class="resourceBox"><h3>Data Science</h3><p>Unlock the power of data with our comprehensive resources</p></a>
+                <a href="#" class="resourceBox"><h3>Technical Interview</h3><p>Create innovative games with expert resources</p></a>
+                <a href="#" class="resourceBox"><h3>Machine Learning</h3><p>Start your interview today with expert resources</p></a>
+            </div>
+
+            <a href="" class="exploreMoreBtn">Explore All Fields</a>
+        </section>
+
+        <section class="topRecommended">
+            <div class="sectionTitle">
+                <h2>Top Recommended</h2>
+                <p>See these great opportunities you can have! And most importantly it is all free!</p>
+            </div>
+
+            <div class="topRecContent">
+                <div class="recBox">
+                    <div class="organization_type"><p>CodePath</p><p>Program</p></div>
+                    <div class="programTitle_description"><p class="programTitle_description_title">Web Development</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p></div>
+
+                    <hr>
+
+                    <div class="btn"><p>Age must be 18+</p><a href="">Apply By May 15</a></div>
+                </div>
+
+                <div class="recBox">
+                    <div class="organization_type"><p>CodePath</p><p>Program</p></div>
+                    <div class="programTitle_description"><p class="programTitle_description_title">Game Development</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p></div>
+
+                    <hr>
+
+                    <div class="btn"><p>Age must be 18+</p><a href="">Apply By May 15</a></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="tools">
+            <div class="sectionTitle">
+                <h2>Tools</h2>
+                <p>We also provide info on how you can prepare yourself for these resources</p>
+            </div>
+
+            <div class="toolsContent">
+                <div class="selectTools">
+                    <button id="interview" onclick="switchToInterview()">Interview</button>
+                    <button id="learning" onclick="switchToLearning()">Learning</button>
+                    <button id="practice" onclick="switchToPractice()">Practice</button>
+                    <button id="other" onclick="switchToOther()">Other</button>
+                </div>
+
+                <div class="toolsContentBox">
+                    <div id="interviewTools" class="toolsContentInfo">
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Interview Warmup: prepare for your next interview with Google</h3><p>Practice Key questions, get insights about your answers...</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Mockup Interview Online: get ready to your career chances</h3><p>Looking for practice interview? Here it is...</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Free Curated Interview Preparation Materials</h3><p>Don't know what to prepare for a interview?</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Technical Interview Prep</h3><p>Practice Key questions, get insights about your answer you might have!</p></a>
+                    </div>
+
+                    <div id="learningTools" class="toolsContentInfo">
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Learn Anything Faster: Build Smarter Study Habits</h3><p>Discover techniques that help you absorb concepts quickly and retain them longer.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Skill Builder: Master New Topics Step by Step</h3><p>Break down complex subjects into simple, manageable learning paths.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Daily Learning Boost: Grow Your Knowledge Every Day</h3><p>Short, focused lessons to help you stay consistent and curious.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Learning Lab: Explore Ideas Through Hands‑On Mini Projects</h3><p>Turn theory into understanding with small, practical experiments.</p></a>
+                    </div>
+
+                    <div id="practiceTools" class="toolsContentInfo">
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Math Practice Hub: Strengthen Your Problem‑Solving Muscles</h3><p>Tackle curated exercises from algebra to calculus with guided hints.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Coding Playground: Practice Algorithms & Build Logic</h3><p>Try bite‑sized programming challenges to sharpen your technical thinking.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Physics Sandbox: Test Concepts Through Real‑World Scenarios</h3><p>Apply formulas, run simulations, and see how the laws of nature play out.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Data Science Mini‑Labs: Analyze, Visualize, Understand</h3><p>Practice with datasets to build intuition for patterns and insights.</p></a>
+                    </div>
+
+                    <div id="otherTools" class="toolsContentInfo">
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>STEM Explorer: Discover Breakthroughs Shaping the Future</h3><p>Learn how innovations in AI, biotech, and engineering are transforming the world.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>How Things Work: The Science Behind Everyday Tech</h3><p>Understand the principles powering devices, apps, and modern systems.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>STEM Career Paths: Find Your Place in the Field</h3><p>Explore roles, skills, and opportunities across science and technology.</p></a>
+                        <a class="toolsContentInfoBox" href="#"><div class="img"></div><h3>Innovation Stories: Meet the Ideas That Changed Everything</h3><p>Dive into the discoveries and inventions that pushed human knowledge forward.</p></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer></footer>
+</body>
+    <script type="module" src="jsFiles/HEADER_FOOTER.js"></script>
+</html>
