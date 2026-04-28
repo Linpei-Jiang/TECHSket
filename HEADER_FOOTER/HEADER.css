@@ -26,6 +26,7 @@ header {
     height: 100px;
     z-index: 9999;
     background: white;
+    transition: background 0.3s;
 }
 .logoSet {
     display: flex;
