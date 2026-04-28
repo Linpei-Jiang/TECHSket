@@ -228,3 +228,14 @@
 @media (max-width: 400px) {.toolsContentInfoBox p {font-size: 12px;}}
 
 #learningTools, #practiceTools, #otherTools {display: none;}
+
+/***************** ABOUT US SECTION *****************/
+.aboutUs {
+    box-sizing: border-box;
+    padding: 100px 0;
+    width: 100%;
+    margin-top: 80px;
+    background: #3b8e85;
+}
+.aboutUs .sectionTitle h2, .aboutUs .sectionTitle p {color: white;}
+

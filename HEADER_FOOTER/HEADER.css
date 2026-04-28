@@ -136,11 +136,11 @@ header a:hover {color: white; font-weight: bold;}
 .icon1 {display: block;}
 .icon {display: none;}
 
-#header[data-page="home"] {.desktopNav .PositionMain a {color: black; font-weight: bold;} .logoSet .icon {display: block;} .logoSet .icon1 {display: none;} .desktopNav li a {color: #000000;} .logo{color: black;} .menu span {background: #4AB2A7;}}
+#header[data-page="home"] {.desktopNav .PositionMain a {color: black; font-weight: bold;} .logoSet .icon {display: block;} .logoSet .icon1 {display: none;} .desktopNav li a {color: #000000;} .logo{color: black;} .menu span {background: #3b8e85;}}
 #header[data-page="home"] header {background: white;}
-#header header {background: #4AB2A7;}
+#header header {background: #3b8e85;}
 #header[data-page="resources"] {.PositionResources a {color: white; font-weight: bold;}}
 #header[data-page="tools"] {.PositionTools a {color: white; font-weight: bold;}}
 #header[data-page="contact"] {.PositionContact a {color: white; font-weight: bold;}}
 
-#header[data-page="home"].transparent header{background: #4AB2A7; .logoSet .icon {display: none;} .logoSet .icon1 {display: block;} .desktopNav li a {color: white;} .logo{color: white;} .menu span {background: white;}}
+#header[data-page="home"].transparent header{background: #3b8e85; .logoSet .icon {display: none;} .logoSet .icon1 {display: block;} .desktopNav li a {color: white;} .logo{color: white;} .menu span {background: white;}}
