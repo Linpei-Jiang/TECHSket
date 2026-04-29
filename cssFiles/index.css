@@ -232,10 +232,48 @@
 /***************** ABOUT US SECTION *****************/
 .aboutUs {
     box-sizing: border-box;
-    padding: 100px 0;
+    padding: 40px 0;
     width: 100%;
     margin-top: 80px;
     background: #3b8e85;
 }
 .aboutUs .sectionTitle h2, .aboutUs .sectionTitle p {color: white;}
+
+.aboutUsContainer {
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+.aboutUsLeft, .aboutUsRight {
+    width: 50%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.aboutUsLeft {
+    padding-left: 100px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.aboutUsLeft p {color: white;}
+.aboutUsLeft a {color: #3b8e85; text-decoration: none; padding: 8px 10px; background: white; border-radius: 5px; width: 200px; margin-top: 20px; font-weight: bold; transition: 0.3s;}
+.aboutUsLeft a:hover {background: #4AB2A7; color: white;}
+
+.aboutUsRight {
+    padding: 50px 50px 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.photoBox {
+    width: 30%;
+    height: 250px;
+    background: white;
+    border-radius: 10px;
+}
 

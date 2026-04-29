@@ -10,4 +10,5 @@ loadComponent("#header", "HEADER_FOOTER/HEADER.html", () => {
     });
 });
 
+loadComponent("#keepInTouch", "HEADER_FOOTER/keepInTouch.html");
 loadComponent("#footer", "HEADER_FOOTER/FOOTER.html");
