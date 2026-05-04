@@ -26,6 +26,23 @@
     font-size: 18px;
 }
 
+.heroRight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    margin-left: -100px;
+}
+
+@media (max-width: 1000px) {
+    .hero {flex-direction: column;}
+    .heroLeft {margin-top: 580px; width: 100%; box-sizing: border-box; height: 500px; padding: 0 50px;}
+    .heroRight {position: absolute; width: 100%; right: 0; top: 100px;}
+}
+
+@media (max-width: 835px) {.heroLeft {margin-top: 420px;}}
+@media (max-width: 550px) {.heroLeft {margin-top: 340px;}}
+
 /***************** OUR RESOURCES SECTION *****************/
 .ourResources {
     display: flex;
@@ -53,7 +70,6 @@
     box-sizing: border-box;
     padding: 30px;
     width: 100%;
-    height: 180px;
     background: white;
     box-shadow: 2px 2px 8px rgba(74, 178, 167, 0.82);
     border-radius: 10px;
@@ -93,6 +109,7 @@
 }
 
 @media (max-width: 850px) {.topRecContent {grid-template-columns: none; gap: 30px;}}
+@media (max-width: 600px) {.topRecContent {width: 95%;}}
 
 .recBox {
     background: white;
@@ -218,13 +235,15 @@
 .img {
     width: 100%;
     height: 50%;
-    background: #3b8e85;
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
 }
 
 .toolsContentInfoBox h3 {margin-top: 10px; font-size: clamp(12px, 1.2vw, 1.5vw); line-height: clamp(15px, 1.5vw, 1.5vw);}
 .toolsContentInfoBox p {margin-top: 10px; font-size: 15px; line-height: clamp(15px, 1.5vw, 1.2vw);}
 
-@media (max-width: 600px) {.toolsContentInfo {grid-template-columns: 48% 48%;}  .toolsContentInfoBox {height: 300px;}}
+@media (max-width: 600px) {.toolsContentInfo {grid-template-columns: 48% 48%; width: 95%;}  .toolsContentInfoBox {height: 300px;}}
 @media (max-width: 400px) {.toolsContentInfoBox p {font-size: 12px;}}
 
 #learningTools, #practiceTools, #otherTools {display: none;}
@@ -275,5 +294,73 @@
     height: 250px;
     background: white;
     border-radius: 10px;
+    transition: 0.3s;
 }
 
+@media (max-width: 700px) {
+    .aboutUsContainer {flex-direction: column;}
+    .aboutUsLeft, .aboutUsRight {width: 100%; padding: 0;}
+    .aboutUsLeft {text-align: center; padding: 20px 40px; align-items: center}
+    .aboutUsRight {margin-top: 20px;}
+}
+@media (max-width: 450px) {.photoBox {height: 180px;}}
+
+
+/***************** WHAT PEOPLE SAY CONTENT *****************/
+.whatPeopleSay {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.whatPeopleSayContent {
+    margin-top: 40px;
+    width: 85%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 65% 35%;
+}
+
+.whatPeopleSayLeft {
+    display: flex;
+    align-items: end;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.whatPeopleSayLeftBox {
+    box-sizing: border-box;
+    padding: 20px;
+    box-shadow: 2px 2px 8px rgba(74, 178, 167, 0.82);
+    width: 45%;
+    border-radius: 10px;
+}
+
+.name {font-weight: bold;}
+.comment1 {padding: 5px 0; color: #818181; font-style: italic;}
+
+.whatPeopleSayRight {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    padding: 10%;
+}
+
+.whatPeopleSayRight a {margin-top: 10px; color: #4AB2A7; font-weight: 500; transition: 0.3s;}
+.whatPeopleSayRight a:hover {color: #3b8e85;}
+
+@media (max-width: 850px) {
+    .whatPeopleSayContent {grid-template-columns: none;}
+    .whatPeopleSayRight {text-align: center; padding: 5%;}
+}
+
+@media (max-width: 600px) {
+    .whatPeopleSayContent {width: 95%;}
+    .name, .comment1, .comment2 {font-size: 12px;}
+    .whatPeopleSayLeftBox {padding: 10px;}
+}
