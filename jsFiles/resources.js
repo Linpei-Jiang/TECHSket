@@ -3,7 +3,7 @@ window.addEventListener("scroll", () => {
     const header = document.getElementById("header");
     if (!header) return;
 
-    if (scrollY > 0) {
+    if (scrollY > window.innerHeight - 200) {
         header.classList.add("transparent");
     } else {
         header.classList.remove("transparent");
@@ -24,7 +24,7 @@ btns.forEach(btn => {
         // Filter items
         items.forEach(item => {
             if (category === "All" || item.dataset.category === category) {
-                item.style.display = "block";
+                item.style.display = "flex";
             } else {
                 item.style.display = "none";
             }

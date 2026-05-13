@@ -3,7 +3,7 @@ window.addEventListener("scroll", () => {
     const header = document.getElementById("header");
     if (!header) return;
 
-    if (scrollY > 0) {
+    if (scrollY > window.innerHeight - 150) {
         header.classList.add("transparent");
     } else {
         header.classList.remove("transparent");
