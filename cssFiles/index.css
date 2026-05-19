@@ -41,7 +41,8 @@
 }
 
 @media (max-width: 835px) {.heroLeft {margin-top: 420px;}}
-@media (max-width: 550px) {.heroLeft {margin-top: 340px;}}
+@media (max-width: 550px) {.heroLeft {margin-top: 400px;}}
+@media (max-width: 500px) {.heroLeft {margin-top: 230px;} .heroLeft h1 {font-size: 30px; line-height: 30px;}}
 
 /***************** OUR RESOURCES SECTION *****************/
 .ourResources {
@@ -71,7 +72,7 @@
     padding: 30px;
     width: 100%;
     background: white;
-    box-shadow: 2px 2px 8px rgba(74, 178, 167, 0.82);
+    box-shadow: 2px 2px 8px rgba(198, 218, 216, 0.82);
     border-radius: 10px;
     transition: 0.3s;
 }
@@ -83,8 +84,8 @@
     .resourceBox p {font-size: 14px;}
 }
 
-.resourceBox h3 {color: #3b8e85;}
-.resourceBox p {color: #4AB2A7;}
+.resourceBox h3 {color: darkslategray;}
+.resourceBox p {color: gray;}
 
 .resourceBox:hover {background: #3b8e85; scale: 0.99;}
 .resourceBox:hover h3, .resourceBox:hover p {color: white;}
@@ -114,7 +115,7 @@
 .recBox {
     background: white;
     padding: 30px;
-    box-shadow: 2px 2px 8px rgba(74, 178, 167, 0.82);
+    box-shadow: 2px 2px 8px rgba(198, 218, 216, 0.82);
     border-radius: 10px;
 }
 
@@ -224,7 +225,7 @@
     border-radius: 10px;
     padding: 15px;
     color: black;
-    box-shadow: 2px 2px 5px rgba(74, 178, 167, 0.82);
+    box-shadow: 2px 2px 8px rgba(198, 218, 216, 0.82);
     transition: 0.3s;
 }
 
@@ -334,7 +335,7 @@
 .whatPeopleSayLeftBox {
     box-sizing: border-box;
     padding: 20px;
-    box-shadow: 2px 2px 8px rgba(74, 178, 167, 0.82);
+    box-shadow: 2px 2px 8px rgba(198, 218, 216, 0.82);
     width: 45%;
     border-radius: 10px;
 }
